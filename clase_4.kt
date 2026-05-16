@@ -17,8 +17,23 @@ fun main() {
         name = "Ana",
         email="ana@gmail.com",
         grade = 8,
-        isActive = true
+        isActive = false
     )
+        val student2 = Student(
+        id = 2,
+        name = "Juan",
+        email="juan@gmail.com",
+        grade = 5,
+        isActive = true
+    )    
+
+    val student3 = Student(
+        id = 3,
+        name = "Jorge",
+        email="jorge@gmail.com",
+        grade = 3,
+        isActive = true
+    )  
 
     println(student)
     if (student.isActive){
@@ -32,4 +47,6 @@ fun main() {
         "Inactivo"
     }
     println("El estudiante ${student.name} NO esta $status")
+
+  
 }
