@@ -65,7 +65,7 @@ fun main() {
     
     for (variable in students){
         if(variable.isActive){
-            println ("${variable.name} - ${variable.grade}")
+            println ("${variable.name} - ${variable.grade} - ${getStudentResult(variable)}")
         }  
     }
     val result = when (student.grade){
