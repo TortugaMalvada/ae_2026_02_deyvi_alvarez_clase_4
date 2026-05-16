@@ -34,6 +34,14 @@ fun main() {
         grade = 3,
         isActive = true
     )  
+    fun getStudentResult(student:Student):String{
+        return when (student.grade){
+        in 9..10 -> "Sobresaliente"
+        in 7..8 -> "Aprobado"
+        in 0..6 -> "Reprobado"
+        else -> "Nota Invalida"
+    }
+    }
 
     println(student)
     if (student.isActive){
