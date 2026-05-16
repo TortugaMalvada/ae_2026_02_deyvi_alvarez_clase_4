@@ -48,5 +48,25 @@ fun main() {
     }
     println("El estudiante ${student.name} NO esta $status")
 
-  
+    val students = listOf(student, student2, student3)
+    println(students)
+
+    for (student in students){
+        println ("${student.name} - ${student.grade}")       
+    }
+    
+    for (variable in students){
+        if(variable.isActive){
+            println ("${variable.name} - ${variable.grade}")
+        }  
+    }
+    val result = when (student.grade){
+        in 9..10 -> "Sobresaliente"
+        in 7..8 -> "Aprobado"
+        in 0..6 -> "Reprobado"
+        else -> "Nota Invalida"
+    }
+
+    println ("${student.name}: $result")
+    
 }
