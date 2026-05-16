@@ -26,4 +26,10 @@ fun main() {
     } else{
         println("El estudiante ${student.name} NO esta activo.")
     }
+    val status: String = if(student.isActive){
+        "Active"
+    }else{
+        "Inactivo"
+    }
+    println("El estudiante ${student.name} NO esta $status")
 }
